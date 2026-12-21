@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TNEditor - ویرایشگر متن حرفه‌ای</title>
+
+  <!-- استایل هسته و تمام ماژول‌ها -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="modules/toolbar/toolbar.css">
+  <link rel="stylesheet" href="modules/formatting/formatting.css">
+  <link rel="stylesheet" href="modules/fontsize/fontsize.css">
+  <link rel="stylesheet" href="modules/spacing/spacing.css">
+  <link rel="stylesheet" href="modules/alignment/alignment.css">
+  <link rel="stylesheet" href="modules/symbols/symbols.css">
+  <link rel="stylesheet" href="modules/insert/insert.css">
+  <link rel="stylesheet" href="modules/image-tools/image-tools.css">
+  <link rel="stylesheet" href="modules/table-tools/table-tools.css">
+  <link rel="stylesheet" href="modules/codeblock/codeblock.css">
+  <link rel="stylesheet" href="modules/clean-paste/clean-paste.css">
+  <link rel="stylesheet" href="modules/find-replace/find-replace.css">
+  <link rel="stylesheet" href="modules/history/history.css">
+  <link rel="stylesheet" href="modules/autosave/autosave.css">
+  <link rel="stylesheet" href="modules/fullscreen/fullscreen.css">
+  <link rel="stylesheet" href="modules/settings/settings.css">
+  <link rel="stylesheet" href="modules/fonts/fonts.css">
+  <link rel="stylesheet" href="modules/export/export.css">
+<link rel="stylesheet" href="modules/help/help.css">
+<link rel="stylesheet" href="modules/seo-check/seo-check.css">
+<link rel="stylesheet" href="modules/char-limit/char-limit.css">
+<link rel="stylesheet" href="modules/slash-commands/slash-commands.css">
+<link rel="stylesheet" href="modules/callout/callout.css">
+<link rel="stylesheet" href="modules/toc/toc.css">
+<link rel="stylesheet" href="modules/media/media.css">
+<link rel="stylesheet" href="modules/templates/templates.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 50%, #dbeafe 100%);
+      transition: background 0.3s ease;
+    }
+    [data-theme="dark"] body {
+      background: linear-gradient(135deg, #090d16 0%, #1e1b4b 50%, #0f172a 100%);
+    }
+    .demo-box { width: 100%; max-width: 1020px; }
+  </style>
+</head>
+<body>
+  <div class="demo-box">
+    <textarea id="myEditor"><p>سلام! ویرایشگر حرفه‌ای <strong>TNEditor</strong> آماده استفاده در پروژه‌های شماست.</p></textarea>
+  </div>
+
+  <!-- هسته و تمام ماژول‌ها -->
+  <script src="editor.js"></script>
+  <script src="modules/toolbar/toolbar.js"></script>
+  <script src="modules/formatting/formatting.js"></script>
+  <script src="modules/fontsize/fontsize.js"></script>
+  <script src="modules/spacing/spacing.js"></script>
+  <script src="modules/alignment/alignment.js"></script>
+  <script src="modules/symbols/symbols.js"></script>
+  <script src="modules/insert/insert.js"></script>
+  <script src="modules/image-tools/image-tools.js"></script>
+  <script src="modules/table-tools/table-tools.js"></script>
+  <script src="modules/codeblock/codeblock.js"></script>
+  <script src="modules/clean-paste/clean-paste.js"></script>
+  <script src="modules/find-replace/find-replace.js"></script>
+  <script src="modules/history/history.js"></script>
+  <script src="modules/autosave/autosave.js"></script>
+  <script src="modules/fullscreen/fullscreen.js"></script>
+  <script src="modules/settings/settings.js"></script>
+  <script src="fonts/fonts.js"></script>
+  <script src="modules/fonts/fonts.js"></script>
+  <script src="modules/export/export.js"></script>
+<script src="modules/help/help.js"></script>
+<script src="modules/seo-check/seo-check.js"></script>
+<script src="modules/char-limit/char-limit.js"></script>
+<script src="modules/slash-commands/slash-commands.js"></script>
+<script src="modules/callout/callout.js"></script>
+<script src="modules/toc/toc.js"></script>
+<script src="modules/media/media.js"></script>
+<script src="modules/templates/templates.js"></script>
+  <script>
+    const editor = TNEditor.create('#myEditor', {
+      title: 'TNEditor',
+      logo: 'logo/logo.png',
+      placeholder: 'محتوای مقاله یا صفحه خود را بنویسید...',
+      upload: {
+        url: '',                  // در صورت خالی بودن، تصاویر آفلاین Base64 درج می‌شوند
+        folder: 'articles/2026',
+        fieldName: 'files',
+        headers: {}
+      },
+      onSave: (bundle) => {
+        console.log('خروجی ذخیره شد:', bundle); // { html, css, js }
+      }
+    });
+  </script>
+</body>
+</html>

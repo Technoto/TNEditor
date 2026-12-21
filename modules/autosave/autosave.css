@@ -1,0 +1,59 @@
+.tn-autosave-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 18px;
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 0.8rem;
+  color: var(--text-main);
+}
+
+.tn-autosave-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tn-as-btn {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.tn-as-btn:hover {
+  background: var(--btn-hover);
+}
+
+.tn-as-btn.is-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+.tn-autosave-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.tn-autosave-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.tn-autosave-dot.is-saving {
+  background: #f59e0b;
+}

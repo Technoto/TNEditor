@@ -1,0 +1,66 @@
+.tn-workspace .tn-toc {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--glass-sub);
+  border: 1px solid var(--glass-border);
+}
+
+.tn-workspace .tn-toc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.tn-workspace .tn-toc-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.tn-workspace .tn-toc-actions {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.tn-workspace .tn-toc-btn {
+  padding: 2px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.tn-workspace .tn-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tn-workspace .tn-toc-list li.tn-toc-h2 {
+  padding-inline-start: 16px;
+}
+
+.tn-workspace .tn-toc-list li.tn-toc-h3 {
+  padding-inline-start: 32px;
+  font-size: 0.88em;
+}
+
+.tn-workspace .tn-toc-list a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.tn-workspace .tn-toc-list a:hover {
+  text-decoration: underline;
+}

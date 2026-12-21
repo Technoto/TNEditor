@@ -1,0 +1,148 @@
+/* غیرفعال کردن ابزارهای دیداری در حالت کدنویسی */
+.tn-editor.is-code-mode .tn-toolbar .tn-tool-group:not(:last-child) {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.tn-source-btn {
+  gap: 6px;
+  padding: 0 10px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+/* کانتینر محیط کد */
+.tn-code-panel {
+  display: none;
+  flex-direction: column;
+  min-height: 350px;
+  max-height: 62vh;
+}
+
+.tn-editor.is-code-mode .tn-workspace {
+  display: none;
+}
+
+.tn-editor.is-code-mode .tn-code-panel {
+  display: flex;
+}
+
+/* نوار تب‌های HTML / CSS / JS */
+.tn-code-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="dark"] .tn-code-bar {
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.tn-code-tabs, .tn-code-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tn-code-tab {
+  position: relative;
+  padding: 5px 13px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.tn-code-tab:hover {
+  color: var(--text-main);
+  background: var(--btn-hover);
+}
+
+.tn-code-tab.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tn-code-tab.has-content::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+  margin-inline-start: 6px;
+  vertical-align: middle;
+}
+
+.tn-code-action {
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-sub);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.tn-code-action:hover {
+  background: var(--btn-hover);
+  border-color: var(--accent);
+}
+
+.tn-code-action.is-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* ناحیه تایپ کد */
+.tn-code-area {
+  flex: 1;
+  width: 100%;
+  min-height: 295px;
+  padding: 18px 22px;
+  border: none;
+  outline: none;
+  resize: none;
+  background: rgba(15, 23, 42, 0.03);
+  color: var(--text-main);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  tab-size: 2;
+  direction: ltr;
+  text-align: left;
+  overflow-y: auto;
+}
+
+[data-theme="dark"] .tn-code-area {
+  background: rgba(2, 6, 23, 0.35);
+}
+
+/* مودال پیش‌نمایش زنده */
+.tn-preview-modal {
+  max-width: 760px;
+  height: 75vh;
+}
+
+.tn-preview-frame {
+  flex: 1;
+  width: 100%;
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  background: #ffffff;
+}

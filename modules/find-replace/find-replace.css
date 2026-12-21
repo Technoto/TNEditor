@@ -1,0 +1,97 @@
+.tn-find-panel {
+  position: absolute;
+  top: 98px;
+  inset-inline-end: 16px;
+  width: min(370px, calc(100% - 32px));
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--glass-modal);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  z-index: 42;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tn-find-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tn-find-input {
+  flex: 1;
+  min-width: 0;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-sub);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.82rem;
+  outline: none;
+}
+
+.tn-find-input:focus {
+  border-color: var(--accent);
+}
+
+.tn-find-count {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  padding: 0 4px;
+}
+
+.tn-find-btn {
+  height: 32px;
+  min-width: 30px;
+  padding: 0 8px;
+  border-radius: 8px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-sub);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.tn-find-btn:hover {
+  background: var(--btn-hover);
+  border-color: var(--accent);
+}
+
+.tn-find-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.tn-find-btn.is-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+/* هایلایت کلمات پیداشده داخل متن */
+.tn-workspace mark[data-tn-find] {
+  background: rgba(250, 204, 21, 0.45);
+  color: inherit;
+  border-radius: 4px;
+  padding: 0 2px;
+}
+
+.tn-workspace mark[data-tn-find].is-current {
+  background: var(--accent);
+  color: #fff;
+}

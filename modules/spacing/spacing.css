@@ -1,0 +1,65 @@
+.tn-spacing-box {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  overflow: hidden;
+  direction: ltr;
+  transition: border-color 0.18s ease;
+}
+
+.tn-spacing-box:hover,
+.tn-spacing-box:focus-within {
+  border-color: var(--accent);
+}
+
+.tn-sp-icon {
+  padding: 0 6px;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+}
+
+.tn-sp-step {
+  width: 24px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-main);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tn-sp-step:hover {
+  background: var(--btn-hover);
+  color: var(--accent);
+}
+
+.tn-sp-input {
+  width: 42px;
+  height: 100%;
+  border: none;
+  border-inline: 1px solid var(--glass-border);
+  background: transparent;
+  color: var(--text-main);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.tn-sp-input::-webkit-inner-spin-button,
+.tn-sp-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

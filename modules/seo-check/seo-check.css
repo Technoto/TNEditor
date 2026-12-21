@@ -1,0 +1,226 @@
+.tn-seo-btn {
+  gap: 6px;
+  padding: 0 9px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.tn-seo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  flex-shrink: 0;
+  transition: background 0.2s ease;
+}
+
+.tn-seo-dot.is-warn { background: #f59e0b; }
+.tn-seo-dot.is-bad { background: #ef4444; }
+
+.tn-seo-backdrop {
+  position: absolute;
+  inset: 0;
+  padding: 24px 28px;
+  background: rgba(15, 23, 42, 0.38);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.tn-seo-modal {
+  width: 100%;
+  max-width: 580px;
+  max-height: 100%;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: var(--glass-modal);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.tn-seo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--glass-border);
+  flex-shrink: 0;
+}
+
+.tn-seo-score-pill {
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+}
+
+.tn-seo-score-pill.is-warn {
+  background: rgba(245, 158, 11, 0.16);
+  color: #f59e0b;
+}
+
+.tn-seo-score-pill.is-bad {
+  background: rgba(239, 68, 68, 0.16);
+  color: #ef4444;
+}
+
+.tn-seo-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-inline-end: 4px;
+}
+
+/* کارت‌های آماری بالا */
+.tn-seo-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.tn-seo-metric {
+  padding: 10px 8px;
+  border-radius: 12px;
+  background: var(--glass-sub);
+  border: 1px solid var(--glass-border);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tn-seo-metric strong {
+  font-size: 0.96rem;
+  color: var(--text-main);
+}
+
+.tn-seo-metric span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+/* لیست بررسی‌های سئو و خوانایی */
+.tn-seo-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tn-seo-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  background: var(--glass-sub);
+  border: 1px solid var(--glass-border);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+.tn-seo-badge {
+  min-width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.tn-seo-check.is-ok .tn-seo-badge {
+  background: rgba(16, 185, 129, 0.16);
+  color: #10b981;
+}
+
+.tn-seo-check.is-warn .tn-seo-badge {
+  background: rgba(245, 158, 11, 0.18);
+  color: #f59e0b;
+}
+
+.tn-seo-check.is-bad .tn-seo-badge {
+  background: rgba(239, 68, 68, 0.16);
+  color: #ef4444;
+}
+
+.tn-seo-check-text strong {
+  display: block;
+  color: var(--text-main);
+  font-size: 0.85rem;
+}
+
+.tn-seo-check-text span {
+  color: var(--text-muted);
+}
+
+/* بخش اصلاح سریع تصاویر بدون alt */
+.tn-seo-alt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(239, 68, 68, 0.06);
+  border: 1px solid rgba(239, 68, 68, 0.28);
+}
+
+.tn-seo-alt-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ef4444;
+}
+
+.tn-seo-alt-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tn-seo-alt-thumb {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--glass-border);
+  flex-shrink: 0;
+}
+
+.tn-seo-alt-input {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.8rem;
+  outline: none;
+}
+
+.tn-seo-alt-input:focus {
+  border-color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .tn-seo-backdrop { padding: 14px; }
+  .tn-seo-modal { padding: 16px; }
+  .tn-seo-metrics { grid-template-columns: repeat(2, 1fr); }
+}

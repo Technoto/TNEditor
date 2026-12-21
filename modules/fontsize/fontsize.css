@@ -1,0 +1,64 @@
+.tn-fontsize-box {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  overflow: hidden;
+  direction: ltr;
+  transition: border-color 0.18s ease;
+}
+
+.tn-fontsize-box:hover,
+.tn-fontsize-box:focus-within {
+  border-color: var(--accent);
+}
+
+.tn-fs-step {
+  width: 26px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tn-fs-step:hover {
+  background: var(--btn-hover);
+  color: var(--accent);
+}
+
+.tn-fs-input {
+  width: 44px;
+  height: 100%;
+  border: none;
+  border-inline: 1px solid var(--glass-border);
+  background: transparent;
+  color: var(--text-main);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.tn-fs-input::-webkit-inner-spin-button,
+.tn-fs-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.tn-fs-unit {
+  padding: 0 6px 0 2px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  user-select: none;
+}

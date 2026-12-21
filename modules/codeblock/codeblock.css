@@ -1,0 +1,76 @@
+.tn-workspace .tn-codeblock {
+  margin: 14px 0;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: rgba(15, 23, 42, 0.92);
+  color: #e2e8f0;
+  overflow: hidden;
+  direction: ltr;
+  text-align: left;
+}
+
+.tn-workspace .tn-codeblock-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 12px;
+  background: rgba(30, 41, 59, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  user-select: none;
+}
+
+.tn-workspace .tn-codeblock-lang {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.tn-workspace .tn-codeblock-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tn-workspace .tn-cb-lang-select,
+.tn-workspace .tn-codeblock-copy,
+.tn-workspace .tn-cb-del {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  font-family: system-ui, Tahoma, sans-serif;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.tn-workspace .tn-cb-lang-select option {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.tn-workspace .tn-cb-del:hover {
+  background: rgba(239, 68, 68, 0.25);
+  border-color: #ef4444;
+  color: #fca5a5;
+}
+
+.tn-workspace .tn-codeblock pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86rem;
+  line-height: 1.65;
+  tab-size: 2;
+}
+
+.tn-workspace .tn-codeblock code {
+  display: block;
+  min-height: 1.65em;
+  outline: none;
+  white-space: pre;
+}

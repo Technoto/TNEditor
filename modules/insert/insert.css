@@ -1,0 +1,104 @@
+.tn-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.tn-modal {
+  width: 100%;
+  max-width: 380px;
+  background: var(--glass-modal);
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: var(--glass-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tn-modal h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+}
+
+.tn-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.tn-field input[type="text"],
+.tn-field input[type="url"],
+.tn-field input[type="number"],
+.tn-field input[type="file"] {
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-sub);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.88rem;
+  outline: none;
+}
+
+.tn-field input:focus {
+  border-color: var(--accent);
+}
+
+.tn-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.tn-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.tn-btn-primary, .tn-btn-ghost {
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  cursor: pointer;
+  border: 1px solid var(--glass-border);
+}
+
+.tn-btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+.tn-btn-ghost {
+  background: var(--glass-sub);
+  color: var(--text-main);
+}
+
+.tn-btn-primary:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.tn-upload-error {
+  font-size: 0.8rem;
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 7px 10px;
+  border-radius: 9px;
+}

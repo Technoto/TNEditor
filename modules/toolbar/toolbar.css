@@ -1,0 +1,90 @@
+.tn-toolbar {
+  background: var(--glass-sub);
+  border-bottom: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.tn-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ردیف بالایی: دراپ‌باکس‌ها و انتخابگرها */
+.tn-toolbar-top {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.18);
+  gap: 8px;
+}
+
+.tn-toolbar-top:empty {
+  display: none;
+}
+
+[data-theme="dark"] .tn-toolbar-top {
+  background: rgba(15, 23, 42, 0.24);
+}
+
+/* ردیف پایینی: دکمه‌ها و ابزارها */
+.tn-toolbar-bottom {
+  padding: 8px 14px;
+}
+
+.tn-tool-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tn-sep {
+  width: 1px;
+  height: 22px;
+  background: var(--glass-border);
+  margin: 0 4px;
+}
+
+.tn-tool-btn {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 7px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.tn-tool-btn:hover {
+  background: var(--btn-hover);
+  border-color: var(--glass-border);
+}
+
+.tn-tool-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* غیرفعال کردن ردیف دراپ‌باکس‌ها در حالت کدنویسی */
+.tn-editor.is-code-mode .tn-toolbar-top {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .tn-toolbar-top,
+  .tn-toolbar-bottom {
+    padding: 8px 10px;
+    gap: 5px;
+  }
+  .tn-sep { display: none; }
+}

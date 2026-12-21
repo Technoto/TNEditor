@@ -1,0 +1,5 @@
+.tn-status.is-saved {
+  color: var(--accent);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}

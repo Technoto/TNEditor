@@ -1,0 +1,20 @@
+.tn-font-select {
+  height: 34px;
+  min-width: 125px;
+  max-width: 165px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.tn-font-select:hover,
+.tn-font-select:focus {
+  border-color: var(--accent);
+}

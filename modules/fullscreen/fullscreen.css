@@ -1,0 +1,33 @@
+body.tn-editor-fullscreen-lock {
+  overflow: hidden !important;
+}
+
+.tn-editor.is-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  border-radius: 0 !important;
+  border: none !important;
+  z-index: 9999 !important;
+}
+
+.tn-editor.is-fullscreen .tn-workspace,
+.tn-editor.is-fullscreen .tn-code-panel {
+  flex: 1 1 auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+}
+
+.tn-icon-btn .icon-compress {
+  display: none;
+}
+
+.tn-editor.is-fullscreen .tn-icon-btn .icon-expand {
+  display: none;
+}
+
+.tn-editor.is-fullscreen .tn-icon-btn .icon-compress {
+  display: block;
+}
